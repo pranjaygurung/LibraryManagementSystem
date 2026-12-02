@@ -1,0 +1,3 @@
+[submodule "external-tool"]
+	path = external-tool
+	url = https://github.com/pranjaygurung/RemoteRepoActivity.git
